@@ -117,4 +117,8 @@ Completed: 40/40 OK | Network calls: 40 | 429 hits: 0 | Proactive pauses: 4 | Ga
 
 ## License
 
-MIT © 2026 Sabtain Ali
+MIT
+
+---
+
+<strong>A Sabtain Ali Production</strong>
