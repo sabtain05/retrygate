@@ -1,0 +1,71 @@
+{
+  "name": "retrygate",
+  "version": "1.0.0",
+  "description": "Zero-dependency, header-driven fetch() retry and concurrency gate that shares live Retry-After and RateLimit cooldowns across parallel requests.",
+  "keywords": [
+    "fetch",
+    "retry",
+    "rate-limit",
+    "retry-after",
+    "429",
+    "concurrency",
+    "throttle",
+    "ratelimit",
+    "openai",
+    "anthropic",
+    "llm",
+    "edge",
+    "zero-dependency",
+    "typescript"
+  ],
+  "homepage": "https://github.com/sabtain05/retrygate#readme",
+  "bugs": {
+    "url": "https://github.com/sabtain05/retrygate/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sabtain05/retrygate.git"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Sabtain Ali",
+    "email": "sabtainalipk144@gmail.com",
+    "url": "https://github.com/sabtain05"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/cjs/index.cjs",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.cts",
+        "default": "./dist/cjs/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "node scripts/build.mjs --check",
+    "test": "node --test test/retrygate.test.mjs && node test/cjs-smoke.cjs",
+    "demo": "node demo/demo.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.2"
+  }
+}
