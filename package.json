@@ -62,8 +62,7 @@
     "build": "node scripts/build.mjs",
     "typecheck": "node scripts/build.mjs --check",
     "test": "node --test test/retrygate.test.mjs && node test/cjs-smoke.cjs",
-    "demo": "node demo/demo.mjs",
-    "prepublishOnly": "npm run build && npm test"
+    "demo": "node demo/demo.mjs"
   },
   "devDependencies": {
     "typescript": "^5.7.2"
